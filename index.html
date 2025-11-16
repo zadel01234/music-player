@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <div class="player-container">
+        <div class="album-art">🎵</div>
+        
+        <div class="song-info">
+            <div class="song-title">Midnight Dreams</div>
+            <div class="artist-name">The Synthwave Collective</div>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar">
+                <div class="progress" id="progress"></div>
+            </div>
+            <div class="time-info">
+                <span id="currentTime">1:24</span>
+                <span id="duration">4:32</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn small" id="prevBtn" aria-label="Previous track">⏮️</button>
+            <button class="control-btn play-btn" id="playBtn" aria-label="Play/Pause">▶️</button>
+            <button class="control-btn small" id="nextBtn" aria-label="Next track">⏭️</button>
+        </div>
+
+        <div class="volume-container">
+            <span class="volume-icon">🔊</span>
+            <div class="volume-slider" id="volumeSlider">
+                <div class="volume-level" id="volumeLevel"></div>
+            </div>
+        </div>
+
+        <div class="playlist-toggle">
+            <button class="playlist-btn" id="playlistBtn">View Playlist</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
